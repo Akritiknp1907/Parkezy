@@ -10,6 +10,8 @@ Parkezy is a smart parking management system that connects parking space owners 
 parkezy.vercel.app
 
 ---
+## Screenshot
+![Parkezy Screenshot](./project_screenshot.png)
 
 ## 📌 Features
 
